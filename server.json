@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "uk.co.kids/activities",
+  "title": "kids.co.uk UK Family Activities",
+  "description": "Search UK kids' activities, days out, free ideas and holiday camps across 24 cities on kids.co.uk.",
+  "version": "1.0.0",
+  "websiteUrl": "https://kids.co.uk/",
+  "repository": {
+    "url": "https://github.com/neilstanley/kids-co-uk-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://kids.co.uk/mcp"
+    }
+  ]
+}
