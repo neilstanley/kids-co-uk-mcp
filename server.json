@@ -3,7 +3,7 @@
   "name": "uk.co.kids/activities",
   "title": "kids.co.uk UK Family Activities",
   "description": "Search UK kids' activities, days out, free ideas and holiday camps across 24 cities on kids.co.uk.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://kids.co.uk/",
   "repository": {
     "url": "https://github.com/neilstanley/kids-co-uk-mcp",
@@ -13,6 +13,22 @@
     {
       "type": "streamable-http",
       "url": "https://kids.co.uk/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://kids.co.uk/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "180x180"
+      ]
+    },
+    {
+      "src": "https://kids.co.uk/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
     }
   ]
 }
